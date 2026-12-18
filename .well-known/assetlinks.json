@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.ejaftech.girek",
+        "sha256_cert_fingerprints": ["A8:41:E8:EA:B5:7C:BE:45:A7:A5:2E:97:68:FC:6D:71:32:6F:E1:45:0B:68:F2:75:81:E2:83:FF:E0:F6:B4:B2"]
+      }
+    }]
